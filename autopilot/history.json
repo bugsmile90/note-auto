@@ -1007,5 +1007,26 @@
       "web_search_requests": 11
     },
     "cost_usd": 0.46
+  },
+  {
+    "date": "2026-12-07 09:00",
+    "pillar": "sme",
+    "written_at": "2026-12-06T11:52:38.405Z",
+    "zenn": true,
+    "slug": "wordpress-renewal-checks-before-order",
+    "title": "WordPressサイトの「誰も触れない」状態を脱する：物件検索サイトの案件経験から考える、リニューアル前の3つの確認",
+    "service": "wordpress",
+    "status": "scheduled",
+    "fact_check_warnings": 0,
+    "file": "articles/wordpress-renewal-checks-before-order.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 28,
+      "output_tokens": 13448,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 93898,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.37
   }
 ]
