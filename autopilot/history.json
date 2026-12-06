@@ -1,0 +1,1011 @@
+[
+  {
+    "date": "2026-11-10 09:00",
+    "pillar": "sme",
+    "written_at": "2026-11-09T04:14:27.524Z",
+    "slug": "excel-transcription-automation-first-steps",
+    "title": "Excelの転記・集計作業を約75%減らしたとき、最初にやったこと",
+    "service": "system",
+    "status": "scheduled",
+    "fact_check_warnings": 3,
+    "file": "articles/excel-transcription-automation-first-steps.md",
+    "usage": {
+      "input_tokens": 479294,
+      "output_tokens": 37711,
+      "cache_read_input_tokens": 0,
+      "web_search_requests": 19
+    },
+    "cost_usd": 2.67
+  },
+  {
+    "date": "2026-11-11 09:00",
+    "pillar": "ai-software",
+    "written_at": "2026-11-09T04:14:27.524Z",
+    "slug": "multitenant-rag-rls-pgvector",
+    "title": "マルチテナントRAGの情報漏えいを防ぐ：PostgreSQLのRLSとpgvectorでの実装",
+    "service": "ai-chatbot",
+    "status": "scheduled",
+    "fact_check_warnings": 2,
+    "file": "articles/multitenant-rag-rls-pgvector.md",
+    "usage": {
+      "input_tokens": 1914950,
+      "output_tokens": 118345,
+      "cache_read_input_tokens": 0,
+      "web_search_requests": 49
+    },
+    "cost_usd": 10.03
+  },
+  {
+    "date": "2026-11-12 09:00",
+    "pillar": "news",
+    "written_at": "2026-11-10T09:54:33.509Z",
+    "slug": "ai-vulnerability-discovery-patch-response",
+    "title": "OpenAI「GPT-6 Cyber」発表で何が変わる？中小企業が今見直す脆弱性対応",
+    "service": "quality",
+    "status": "failed",
+    "problems": [
+      "fact-check (statistic, unsupported): 「今回は、その規模と精度が大きく上がりました（Linuxでは166件から948件）。」 — 166件は直前のCyberモデル（GPT-5.6 Cyber）ではなく、汎用モデルGPT-5.6 Solの値です。また、件数は規模の比較であり「精度」を示すものではありません。前モデルとの比較を示す公式の数字はExploitGymのスコア（32.1%→48.5%）です。 Fix: 「規模が大きく上がりました（Linuxでは同条件のGPT-5.6 Solの166件に対し948件。前モデルGPT-5.6 Cyberとの比較ではExploitGymが32.1%→48.5%）」とする。",
+      "fact-check (study_or_survey, contradicted): 「5〜6年前は63日でしたが、2023年には5日になりました。」 — Mandiantの分析では、平均TTEは2018〜2019年が63日、2020〜2021年が44日、2021〜2022年が32日、2023年が5日です。63日は2018〜2019年の値なので、2026年の今から見ると7〜8年前にあたります。また、TTEはパッチ公開の前後を問わない悪用までの平均で、2023年はゼロデイが多数を占めています。そのため「公表から悪用まで」と完全に同じ意味ではありません。 Fix: 「2018〜2019年は平均63日でしたが、2023年には5日になりました（Mandiant調べ。パッチ公開前のゼロデイ悪用も含む平均）」とする。"
+    ],
+    "file": "articles/ai-vulnerability-discovery-patch-response.md",
+    "usage": {
+      "input_tokens": 148,
+      "output_tokens": 87617,
+      "cache_read_input_tokens": 1678930,
+      "cache_creation_input_tokens": 266718,
+      "web_search_requests": 68
+    },
+    "cost_usd": 3.42
+  },
+  {
+    "date": "2026-11-12 09:00",
+    "pillar": "news",
+    "written_at": "2026-11-10T12:13:33.211Z",
+    "slug": "gemini-gems-to-skills-business-checklist",
+    "title": "GeminiのGemsが「スキル」へ移行：業務で使うGemを失わないための確認手順",
+    "service": "ai-consulting",
+    "status": "scheduled",
+    "fact_check_warnings": 3,
+    "file": "articles/gemini-gems-to-skills-business-checklist.md",
+    "usage": {
+      "input_tokens": 110,
+      "output_tokens": 64317,
+      "cache_read_input_tokens": 1144687,
+      "cache_creation_input_tokens": 220571,
+      "web_search_requests": 52
+    },
+    "cost_usd": 2.62
+  },
+  {
+    "date": "2026-11-13 09:00",
+    "pillar": "sme",
+    "written_at": "2026-11-11T00:22:45.992Z",
+    "slug": "inherited-system-first-week-checklist",
+    "title": "前任者がいなくなった業務システム、最初の1週間で確認する6つのこと",
+    "service": "quality",
+    "status": "scheduled",
+    "fact_check_warnings": 1,
+    "file": "articles/inherited-system-first-week-checklist.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 28,
+      "output_tokens": 16927,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 86369,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.39
+  },
+  {
+    "date": "2026-11-14 09:00",
+    "pillar": "ai-software",
+    "written_at": "2026-11-12T01:32:12.953Z",
+    "slug": "rag-abstain-insufficient-evidence",
+    "title": "RAGの回答を「分からない」で止める：根拠不足の判定をPythonで実装する",
+    "service": "ai-chatbot",
+    "status": "scheduled",
+    "fact_check_warnings": 0,
+    "file": "articles/rag-abstain-insufficient-evidence.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 20,
+      "output_tokens": 13992,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 65155,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.3
+  },
+  {
+    "date": "2026-11-15 09:00",
+    "pillar": "news",
+    "written_at": "2026-11-13T00:21:33.047Z",
+    "slug": "php2shell-ipa-alert-php-check",
+    "title": "PHP2Shell（IPA注意喚起）自社サイトは大丈夫？古いPHPの確認手順",
+    "service": "quality",
+    "status": "scheduled",
+    "fact_check_warnings": 1,
+    "file": "articles/php2shell-ipa-alert-php-check.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 68,
+      "output_tokens": 20194,
+      "cache_read_input_tokens": 371195,
+      "cache_creation_input_tokens": 95914,
+      "web_search_requests": 21
+    },
+    "cost_usd": 0.73
+  },
+  {
+    "date": "2026-11-16 09:00",
+    "pillar": "sme",
+    "written_at": "2026-11-14T00:19:46.007Z",
+    "slug": "replace-phone-sheets-status-screen",
+    "title": "電話と管理表で状況確認する会社が、最初に作る「一覧画面」の考え方",
+    "service": "system",
+    "status": "scheduled",
+    "fact_check_warnings": 3,
+    "file": "articles/replace-phone-sheets-status-screen.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 30,
+      "output_tokens": 11947,
+      "cache_read_input_tokens": 14097,
+      "cache_creation_input_tokens": 81489,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.33
+  },
+  {
+    "date": "2026-11-17 09:00",
+    "pillar": "ai-software",
+    "written_at": "2026-11-14T23:54:54.210Z",
+    "slug": "rag-retrieval-eval-recall-mrr",
+    "title": "評価用の質問セットでRAGの検索精度を測る：Recall@kとMRRをPythonで実装",
+    "service": "ai-chatbot",
+    "status": "scheduled",
+    "fact_check_warnings": 2,
+    "file": "articles/rag-retrieval-eval-recall-mrr.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 20,
+      "output_tokens": 14442,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 66706,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.31
+  },
+  {
+    "date": "2026-11-18 09:00",
+    "pillar": "sme",
+    "written_at": "2026-11-15T23:23:04.442Z",
+    "slug": "generative-ai-estimate-five-questions",
+    "title": "生成AI導入の見積もりは妥当？発注前に開発者へ聞く5つの質問",
+    "service": "ai-consulting",
+    "status": "scheduled",
+    "fact_check_warnings": 3,
+    "file": "articles/generative-ai-estimate-five-questions.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 20,
+      "output_tokens": 10525,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 61019,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.26
+  },
+  {
+    "slug": "rag-abstain-insufficient-evidence",
+    "title": "RAGの回答を「分からない」で止める：根拠不足の判定をPythonで実装する",
+    "file": "articles/rag-abstain-insufficient-evidence.md",
+    "written_at": "2026-11-18T01:36:57.061Z",
+    "cost_usd": 0,
+    "date": "2026-11-20 09:00",
+    "from": "2026-11-14 09:00",
+    "status": "requeued"
+  },
+  {
+    "date": "2026-11-19 09:00",
+    "pillar": "case-story",
+    "written_at": "2026-11-18T07:08:13.830Z",
+    "zenn": false,
+    "slug": "delivery-status-time-cut-70",
+    "title": "配送状況の確認時間を約70%短縮した話：電話と管理表をやめて最初に作った4つの機能",
+    "service": "system",
+    "status": "failed",
+    "fact_check_warnings": 1,
+    "file": "off-zenn/delivery-status-time-cut-70.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 20,
+      "output_tokens": 13236,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 67083,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.3,
+    "problems": [
+      "withdrawn on 2026-11-18: it told the case with details the profile does not give (invented experience); rewritten under the stricter fact-check rule"
+    ]
+  },
+  {
+    "date": "2026-11-20 09:00",
+    "pillar": "case-story",
+    "written_at": "2026-11-18T07:08:13.830Z",
+    "zenn": false,
+    "slug": "ec-inventory-sync-80-percent-automation",
+    "title": "在庫更新の約80%を自動化したとき、二重更新と取りこぼしを防ぐために入れた4つの仕組み",
+    "service": "system",
+    "status": "failed",
+    "fact_check_warnings": 1,
+    "file": "off-zenn/ec-inventory-sync-80-percent-automation.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 24,
+      "output_tokens": 16036,
+      "cache_read_input_tokens": 17388,
+      "cache_creation_input_tokens": 70657,
+      "web_search_requests": 3
+    },
+    "cost_usd": 0.37,
+    "problems": [
+      "withdrawn on 2026-11-18: it told the case with details the profile does not give (invented experience); rewritten under the stricter fact-check rule"
+    ]
+  },
+  {
+    "date": "2026-11-19 09:00",
+    "pillar": "case-story",
+    "written_at": "2026-11-18T19:13:48.221Z",
+    "zenn": true,
+    "slug": "production-progress-dashboard-case",
+    "title": "生産管理の「進捗を聞いて回る」をやめて、進捗確認を約60%短縮した話",
+    "service": "system",
+    "status": "scheduled",
+    "fact_check_warnings": 1,
+    "file": "articles/production-progress-dashboard-case.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 20,
+      "output_tokens": 11776,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 69185,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.29
+  },
+  {
+    "date": "2026-11-20 09:00",
+    "pillar": "case-story",
+    "written_at": "2026-11-18T19:13:48.221Z",
+    "zenn": false,
+    "slug": "webrtc-live-streaming-ops-reduction",
+    "title": "ライブ配信の運営作業を約50%削減した話：WebRTC配信で最初に決めた4つのこと",
+    "service": "system",
+    "status": "failed",
+    "problems": [
+      "fact-check (title_overclaim, contradicted): 「ライブ配信の運営作業を約50%削減した話：WebRTC配信で最初に決めた4つのこと」 — タイトルは「最初に決めた4つ」と案件で実際に決めたように読めますが、本文では4つの分割は実際に決めたことではなく、50%削減との因果も述べていないとしています。 Fix: 「ライブ配信の運営作業を約50%削減した案件から考える、WebRTC配信で最初に決めたい4つの分割」のように、助言であることが分かる題にする。"
+    ],
+    "file": "off-zenn/webrtc-live-streaming-ops-reduction.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 28,
+      "output_tokens": 18792,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 97155,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.43
+  },
+  {
+    "date": "2026-11-19 09:00",
+    "slug": "production-progress-dashboard-case",
+    "title": "生産管理の「進捗を聞いて回る」をやめて、進捗確認を約60%短縮した話",
+    "file": "off-zenn/production-progress-dashboard-case.md",
+    "written_at": "2026-11-18T21:14:07.762Z",
+    "status": "zenn refused",
+    "cost_usd": 0
+  },
+  {
+    "date": "2026-11-20 09:00",
+    "pillar": "case-story",
+    "written_at": "2026-11-18T21:14:07.762Z",
+    "zenn": false,
+    "slug": "internal-search-elasticsearch-60-percent",
+    "title": "社内の情報検索時間を約60%短縮した話：Elasticsearch導入で最初に決めた3つのこと",
+    "service": "ai-chatbot",
+    "status": "failed",
+    "problems": [
+      "fact-check (self_claim, unsupported): 「この順で進めた案件では、検索時間を約60%（測定方法は非公開）削減し、担当者への問い合わせも減らせました。」 — 「この順で進めた」という進め方（取り込み→権限→検索条件の順に決めた）はプロフィールに記載がない。プロフィールにあるのは実施内容と結果のみ。 Fix: 「この3点を、私なら最初に決めます。同種の案件では検索時間を約60%（測定方法は非公開）削減できました。」のように順序の主張を外す。",
+      "fact-check (self_claim, unsupported): 「この記事は、その案件で私が最初に決めた「取り込み」「権限」「検索条件とデータ構造」の3点を整理したものです。」 — 「最初に決めた」という時系列・意思決定の経緯はプロフィールに記載がない。実施内容として3点を実装したことのみ裏付けられる。タイトルの「最初に決めた3つのこと」も同様。 Fix: 「その案件で取り組んだ3点を、私なら最初に決める順で整理しました」のように言い換える。"
+    ],
+    "file": "off-zenn/internal-search-elasticsearch-60-percent.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 28,
+      "output_tokens": 21596,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 100552,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.47
+  },
+  {
+    "date": "2026-11-20 09:00",
+    "pillar": "case-story",
+    "written_at": "2026-11-19T19:13:48.700Z",
+    "zenn": true,
+    "slug": "unify-authz-oauth-rbac-legacy",
+    "title": "認証・認可がバラバラな既存Webアプリを、OAuth 2.0とRBACで統一したときの進め方",
+    "service": "quality",
+    "status": "scheduled",
+    "fact_check_warnings": 0,
+    "file": "articles/unify-authz-oauth-rbac-legacy.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 24,
+      "output_tokens": 17446,
+      "cache_read_input_tokens": 17405,
+      "cache_creation_input_tokens": 76976,
+      "web_search_requests": 4
+    },
+    "cost_usd": 0.41
+  },
+  {
+    "date": "2026-11-21 09:00",
+    "pillar": "case-story",
+    "written_at": "2026-11-19T19:13:48.700Z",
+    "zenn": false,
+    "slug": "wordpress-property-search-field-design",
+    "title": "物件情報の更新時間を約65%削減した話：WordPress物件検索サイトで最初にやった項目設計",
+    "service": "wordpress",
+    "status": "failed",
+    "problems": [
+      "fact-check (self_claim, unverifiable): 「この2つは別の問題に見えますが、原因は同じことが多いと私は考えます。」 — 意見として述べられており、検証対象外に近いです。"
+    ],
+    "file": "off-zenn/wordpress-property-search-field-design.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 28,
+      "output_tokens": 30960,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 105033,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.57
+  },
+  {
+    "date": "2026-11-21 09:00",
+    "pillar": "case-story",
+    "written_at": "2026-11-20T19:13:53.865Z",
+    "zenn": false,
+    "slug": "excel-duplicate-check-history",
+    "title": "複数Excelの重複処理を止めたい：転記ミスをなくすため私が入れた重複チェックと処理履歴",
+    "service": "system",
+    "status": "failed",
+    "problems": [
+      "fact-check (self_claim, unsupported): 「そこで処理履歴を持たせる判断をします。案件のスタックにSQLiteが入っていた通り、小さなデスクトップアプリなら、サーバーなしで動くSQLiteが相性の良い選択肢です。」 — スタックにSQLiteがあることは事実です。ただし、履歴の保存先にSQLiteを使ったとはプロフィールに書かれていません。 Fix: 「私なら処理履歴の保存先にSQLiteを選びます」のように、実際にやったことではなく考え方として書き直してください。"
+    ],
+    "file": "off-zenn/excel-duplicate-check-history.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 28,
+      "output_tokens": 22836,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 104557,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.49
+  },
+  {
+    "date": "2026-11-21 09:00",
+    "pillar": "case-story",
+    "written_at": "2026-11-20T19:13:53.865Z",
+    "zenn": false,
+    "slug": "rag-docs-cite-sources-abstain",
+    "title": "社内文書RAGで「参照元つき・根拠不足は回答を控える」を選んだ理由と、評価用質問で改善を回した話",
+    "service": "ai-chatbot",
+    "status": "scheduled",
+    "fact_check_warnings": 1,
+    "file": "off-zenn/rag-docs-cite-sources-abstain.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 28,
+      "output_tokens": 22601,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 104330,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.49,
+    "moved": "posted on 2026-11-21 at about 19:00 JST (no article had gone out that day)"
+  },
+  {
+    "date": "2026-11-21 09:00",
+    "pillar": "case-story",
+    "written_at": "2026-11-20T21:13:48.831Z",
+    "zenn": false,
+    "slug": "webrtc-live-streaming-device-testing",
+    "title": "ライブ配信の参加手続きを簡単にしたまま、視聴品質のばらつきを検証した話",
+    "service": "system",
+    "status": "failed",
+    "problems": [
+      "fact-check (title_overclaim, unsupported): 「ライブ配信の参加手続きを簡単にしたまま、視聴品質のばらつきを検証した話」 — タイトルは視聴品質のばらつきを検証した実績のように読めます。しかし本文は「私なら〜します」という設計案が中心で、品質のばらつきを測った結果は載っていません。プロフィールにあるのも複数端末での動作検証までです。 Fix: 「…視聴品質のばらつきを数字で見るための設計」のように、設計案であることが分かるタイトルにする。"
+    ],
+    "file": "off-zenn/webrtc-live-streaming-device-testing.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 28,
+      "output_tokens": 24149,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 99435,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.49
+  },
+  {
+    "date": "2026-11-22 09:00",
+    "pillar": "case-story",
+    "written_at": "2026-11-21T19:13:49.081Z",
+    "zenn": false,
+    "slug": "webrtc-live-ops-reduction-lessons",
+    "title": "ライブ配信の運営作業を約50%削減した案件から考える、WebRTC配信で最初に決めたい4つのこと",
+    "service": "system",
+    "status": "scheduled",
+    "fact_check_warnings": 1,
+    "file": "off-zenn/webrtc-live-ops-reduction-lessons.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 26,
+      "output_tokens": 13791,
+      "cache_read_input_tokens": 27234,
+      "cache_creation_input_tokens": 71629,
+      "web_search_requests": 3
+    },
+    "cost_usd": 0.35
+  },
+  {
+    "date": "2026-11-23 09:00",
+    "pillar": "ai-software",
+    "written_at": "2026-11-21T19:13:49.081Z",
+    "zenn": false,
+    "slug": "rag-regression-test-eval-set",
+    "title": "RAGの「回答テスト」を回す：評価用質問30問で参照元の外れと拒否判定の悪化を検知する",
+    "service": "ai-chatbot",
+    "status": "scheduled",
+    "fact_check_warnings": 0,
+    "file": "off-zenn/rag-regression-test-eval-set.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 30,
+      "output_tokens": 23688,
+      "cache_read_input_tokens": 9061,
+      "cache_creation_input_tokens": 108386,
+      "web_search_requests": 1
+    },
+    "cost_usd": 0.52
+  },
+  {
+    "date": "2026-11-24 09:00",
+    "pillar": "news",
+    "written_at": "2026-11-22T19:13:46.440Z",
+    "zenn": false,
+    "slug": "nginx-vulnerability-check-for-clients",
+    "title": "NGINXに緊急の脆弱性：自社サイトは対象？発注先に確認したい5つのこと",
+    "service": "quality",
+    "status": "failed",
+    "problems": [
+      "textlint (line 17): 文末が\"。\"で終わっていません。\n理由: 句点は文の境界を明確にし、読み手の理解を助けます\n修正: 適切な文末表現で文を完結させ、句点を追加してください\n例: 「〜です。」「〜ます。」「〜でした。」など",
+      "textlint (line 27): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"です。\"\nTotal:\nである  : 0\nですます: 20\n",
+      "textlint (line 28): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"です。\"\nTotal:\nである  : 0\nですます: 20\n",
+      "textlint (line 29): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"です。\"\nTotal:\nである  : 0\nですます: 20\n",
+      "textlint (line 29): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"です。\"\nTotal:\nである  : 0\nですます: 20\n",
+      "textlint (line 30): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"です。\"\nTotal:\nである  : 0\nですます: 20\n",
+      "textlint (line 44): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 0\nですます: 20\n",
+      "textlint (line 45): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 0\nですます: 20\n",
+      "textlint (line 46): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 0\nですます: 20\n",
+      "textlint (line 64): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"です。\"\nTotal:\nである  : 0\nですます: 20\n",
+      "textlint (line 65): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"です。\"\nTotal:\nである  : 0\nですます: 20\n",
+      "textlint (line 119): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 0\nですます: 20\n",
+      "textlint (line 120): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"です。\"\nTotal:\nである  : 0\nですます: 20\n",
+      "textlint (line 121): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 0\nですます: 20\n",
+      "textlint (line 121): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 0\nですます: 20\n",
+      "textlint (line 161): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 0\nですます: 20\n",
+      "textlint (line 162): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 0\nですます: 20\n",
+      "textlint (line 163): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 0\nですます: 20\n",
+      "textlint (line 164): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"です。\"\nTotal:\nである  : 0\nですます: 20\n",
+      "textlint (line 165): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 0\nですます: 20\n",
+      "textlint (line 166): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"です。\"\nTotal:\nである  : 0\nですます: 20\n"
+    ],
+    "file": "off-zenn/nginx-vulnerability-check-for-clients.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 54,
+      "output_tokens": 21595,
+      "cache_read_input_tokens": 194710,
+      "cache_creation_input_tokens": 111581,
+      "web_search_requests": 10
+    },
+    "cost_usd": 0.63
+  },
+  {
+    "date": "2026-11-24 09:00",
+    "pillar": "news",
+    "written_at": "2026-11-22T21:13:52.825Z",
+    "zenn": false,
+    "slug": "php-security-release-nov-2026-check",
+    "title": "PHP 8.5.13など修正版が公開、更新を急ぐ理由と発注先への確認事項",
+    "service": "quality",
+    "status": "scheduled",
+    "fact_check_warnings": 0,
+    "file": "off-zenn/php-security-release-nov-2026-check.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 48,
+      "output_tokens": 15716,
+      "cache_read_input_tokens": 197872,
+      "cache_creation_input_tokens": 89897,
+      "web_search_requests": 24
+    },
+    "cost_usd": 0.66
+  },
+  {
+    "date": "2026-11-25 09:00",
+    "pillar": "case-story",
+    "written_at": "2026-11-23T19:13:49.594Z",
+    "zenn": true,
+    "slug": "multitenant-ai-saas-quality-cost-ops",
+    "title": "マルチテナントAI SaaS開発から考える、回答品質・速度・コストを両立する運用の土台4つ",
+    "service": "ai-chatbot",
+    "status": "scheduled",
+    "fact_check_warnings": 1,
+    "file": "articles/multitenant-ai-saas-quality-cost-ops.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 20,
+      "output_tokens": 9567,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 67095,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.26
+  },
+  {
+    "date": "2026-11-26 09:00",
+    "pillar": "sme",
+    "written_at": "2026-11-24T19:13:55.006Z",
+    "zenn": false,
+    "slug": "wordpress-renewal-before-decide-four",
+    "title": "WordPressの更新が怖い会社へ:物件検索サイトで更新時間を約65%削減した案件から考える、移行前に決めたい4つのこと",
+    "service": "wordpress",
+    "status": "failed",
+    "problems": [
+      "fact-check (title_overclaim, unsupported): 「物件検索サイトの案件では、項目の整理や管理画面の調整を含む改善の結果、更新時間は約65%削減となりました。」 — プロフィールには「約65%削減」とありますが、その要因が項目整理と管理画面調整だという内訳はありません。検索機能などを含む案件全体の結果とも読めます。 Fix: 「案件全体の結果として約65%削減。内訳は未分解」のように断定を弱めてください。"
+    ],
+    "file": "off-zenn/wordpress-renewal-before-decide-four.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 30,
+      "output_tokens": 17012,
+      "cache_read_input_tokens": 17430,
+      "cache_creation_input_tokens": 96747,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.42
+  },
+  {
+    "date": "2026-11-26 09:00",
+    "pillar": "sme",
+    "written_at": "2026-11-24T21:13:50.440Z",
+    "zenn": false,
+    "slug": "align-data-before-system-building",
+    "title": "生産管理案件の経験から考える、システム化の前に部署間で揃えたい4つのこと",
+    "service": "system",
+    "status": "scheduled",
+    "fact_check_warnings": 2,
+    "file": "off-zenn/align-data-before-system-building.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 30,
+      "output_tokens": 13415,
+      "cache_read_input_tokens": 17486,
+      "cache_creation_input_tokens": 92604,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.37
+  },
+  {
+    "date": "2026-11-27 09:00",
+    "pillar": "ai-software",
+    "written_at": "2026-11-25T03:02:09.055Z",
+    "zenn": false,
+    "slug": "rag-hybrid-search-fulltext-vector",
+    "title": "RAGの検索を「ベクトルだけ」にしない：全文検索を併用する判断基準と、評価用質問での確かめ方",
+    "service": "ai-chatbot",
+    "status": "failed",
+    "problems": [
+      "textlint (line 99): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 1\nですます: 25\n",
+      "textlint (line 100): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 1\nですます: 25\n",
+      "textlint (line 100): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"です。\"\nTotal:\nである  : 1\nですます: 25\n",
+      "textlint (line 101): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 1\nですます: 25\n",
+      "textlint (line 101): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 1\nですます: 25\n",
+      "textlint (line 117): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"です。\"\nTotal:\nである  : 1\nですます: 25\n",
+      "textlint (line 117): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 1\nですます: 25\n",
+      "textlint (line 118): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"です。\"\nTotal:\nである  : 1\nですます: 25\n",
+      "textlint (line 164): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"です。\"\nTotal:\nである  : 1\nですます: 25\n",
+      "textlint (line 165): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 1\nですます: 25\n",
+      "textlint (line 165): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 1\nですます: 25\n",
+      "textlint (line 166): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 1\nですます: 25\n",
+      "textlint (line 180): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 1\nですます: 25\n",
+      "textlint (line 180): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 1\nですます: 25\n",
+      "textlint (line 181): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 1\nですます: 25\n",
+      "textlint (line 181): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 1\nですます: 25\n",
+      "textlint (line 182): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 1\nですます: 25\n",
+      "textlint (line 182): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 1\nですます: 25\n",
+      "textlint (line 183): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 1\nですます: 25\n",
+      "textlint (line 183): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 1\nですます: 25\n",
+      "textlint (line 184): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 1\nですます: 25\n",
+      "textlint (line 188): 文末が\"。\"で終わっていません。\n理由: 句点は文の境界を明確にし、読み手の理解を助けます\n修正: 適切な文末表現で文を完結させ、句点を追加してください\n例: 「〜です。」「〜ます。」「〜でした。」など",
+      "textlint (line 192): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 1\nですます: 25\n",
+      "textlint (line 193): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 1\nですます: 25\n",
+      "textlint (line 195): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 1\nですます: 25\n",
+      "textlint (line 196): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 1\nですます: 25\n"
+    ],
+    "file": "off-zenn/rag-hybrid-search-fulltext-vector.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 38,
+      "output_tokens": 21373,
+      "cache_read_input_tokens": 63980,
+      "cache_creation_input_tokens": 105995,
+      "web_search_requests": 1
+    },
+    "cost_usd": 0.5
+  },
+  {
+    "date": "2026-11-27 09:00",
+    "pillar": "ai-software",
+    "written_at": "2026-11-25T19:13:50.843Z",
+    "zenn": false,
+    "slug": "rag-quality-logging-design",
+    "title": "LLM APIのエラー監視で、RAGの「静かな品質劣化」に気づく：ログ設計を私ならこう決める",
+    "service": "ai-chatbot",
+    "status": "scheduled",
+    "fact_check_warnings": 2,
+    "file": "off-zenn/rag-quality-logging-design.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 28,
+      "output_tokens": 24022,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 110427,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.52
+  },
+  {
+    "date": "2026-11-28 09:00",
+    "pillar": "news",
+    "written_at": "2026-11-26T02:12:30.362Z",
+    "zenn": false,
+    "slug": "oracle-java-november-2026-update-check",
+    "title": "Oracle Java更新(2026年11月)でIPAが早急対応を呼びかけ、発注先に確認したい4つのこと",
+    "service": "quality",
+    "status": "scheduled",
+    "fact_check_warnings": 3,
+    "file": "off-zenn/oracle-java-november-2026-update-check.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 76,
+      "output_tokens": 16428,
+      "cache_read_input_tokens": 454738,
+      "cache_creation_input_tokens": 95091,
+      "web_search_requests": 21
+    },
+    "cost_usd": 0.7
+  },
+  {
+    "date": "2026-11-29 09:00",
+    "pillar": "case-story",
+    "written_at": "2026-11-27T02:10:17.772Z",
+    "zenn": false,
+    "slug": "permission-aware-fulltext-search-design",
+    "title": "社内情報の検索時間を約60%短縮した案件から考える、権限つき全文検索で先に決めたい4つのこと",
+    "service": "system",
+    "status": "scheduled",
+    "fact_check_warnings": 0,
+    "file": "off-zenn/permission-aware-fulltext-search-design.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 20,
+      "output_tokens": 13665,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 73319,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.32
+  },
+  {
+    "date": "2026-11-30 09:00",
+    "pillar": "sme",
+    "written_at": "2026-11-28T01:58:16.223Z",
+    "zenn": true,
+    "slug": "before-ai-inquiry-chatbot-three-rules",
+    "title": "問い合わせ対応をAIに任せる前に、決めておきたい3つのこと：参照元・「分からない」・テスト質問",
+    "service": "ai-chatbot",
+    "status": "scheduled",
+    "fact_check_warnings": 1,
+    "file": "articles/before-ai-inquiry-chatbot-three-rules.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 20,
+      "output_tokens": 9359,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 68083,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.26
+  },
+  {
+    "date": "2026-12-01 09:00",
+    "pillar": "ai-software",
+    "written_at": "2026-11-29T00:36:38.352Z",
+    "zenn": false,
+    "slug": "rag-chunking-eval-comparison",
+    "title": "RAGの回答をテストで守る：チャンク分割を変えても品質が落ちないか、評価用質問で比較する実装",
+    "service": "ai-chatbot",
+    "status": "scheduled",
+    "fact_check_warnings": 1,
+    "file": "off-zenn/rag-chunking-eval-comparison.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 12,
+      "output_tokens": 6381,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 43986,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.17
+  },
+  {
+    "date": "2026-12-02 09:00",
+    "pillar": "case-story",
+    "written_at": "2026-11-30T01:20:01.076Z",
+    "zenn": false,
+    "slug": "excel-automation-what-not-to-build",
+    "title": "月次の集計ミスをなくしたい：定型のデータ処理時間を約75%減らした案件から考える、私なら決める「やらないこと」",
+    "service": "system",
+    "status": "scheduled",
+    "fact_check_warnings": 1,
+    "file": "off-zenn/excel-automation-what-not-to-build.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 20,
+      "output_tokens": 16432,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 72006,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.34
+  },
+  {
+    "date": "2026-12-03 09:00",
+    "pillar": "sme",
+    "written_at": "2026-12-01T08:57:53.606Z",
+    "zenn": false,
+    "slug": "maintenance-cost-estimate-check",
+    "title": "見積もりの「保守費用」が高いか安いか、発注前に確認したい4つのこと：引き継ぎ案件の経験から",
+    "service": "quality",
+    "status": "failed",
+    "problems": [
+      "textlint (line 142): 文末が\"。\"で終わっていません。\n理由: 句点は文の境界を明確にし、読み手の理解を助けます\n修正: 適切な文末表現で文を完結させ、句点を追加してください\n例: 「〜です。」「〜ます。」「〜でした。」など",
+      "fact-check (title_overclaim, contradicted): 「見積もりの「保守費用」が高いか安いか、発注前に確認したい4つのこと：引き継ぎ案件の経験から」 — タイトルは「引き継ぎ案件の経験」を根拠にしているように読めます。しかし本文では、保守の運用実績は書かないと明言しています。プロフィールにも引き継ぎ案件の記載はありません。本文の経験は開発案件のみです。 Fix: 副題を「開発案件の経験から考える」などに変更する。"
+    ],
+    "file": "off-zenn/maintenance-cost-estimate-check.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 30,
+      "output_tokens": 17726,
+      "cache_read_input_tokens": 17874,
+      "cache_creation_input_tokens": 100314,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.43
+  },
+  {
+    "date": "2026-12-03 09:00",
+    "pillar": "sme",
+    "written_at": "2026-12-01T09:23:57.853Z",
+    "zenn": false,
+    "slug": "excel-dependency-before-systemizing",
+    "title": "「Excelが属人化している会社」が、システム化の前に決めたい4つのこと：定型処理を約75%減らした案件から考える",
+    "service": "system",
+    "status": "scheduled",
+    "fact_check_warnings": 1,
+    "file": "off-zenn/excel-dependency-before-systemizing.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 22,
+      "output_tokens": 8430,
+      "cache_read_input_tokens": 17923,
+      "cache_creation_input_tokens": 67346,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.26
+  },
+  {
+    "date": "2026-12-04 09:00",
+    "pillar": "ai-software",
+    "written_at": "2026-12-02T15:37:44.131Z",
+    "zenn": true,
+    "slug": "rag-permission-filter-before-llm",
+    "title": "RAGの検索結果を「権限で絞ってから」LLMに渡す：マルチテナントSaaSで私が採る実装順",
+    "service": "ai-chatbot",
+    "status": "scheduled",
+    "fact_check_warnings": 0,
+    "file": "articles/rag-permission-filter-before-llm.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 20,
+      "output_tokens": 17155,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 76868,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.36
+  },
+  {
+    "date": "2026-12-05 09:00",
+    "pillar": "news",
+    "written_at": "2026-12-03T19:13:48.207Z",
+    "zenn": false,
+    "slug": "movable-type-wizard-vulnerability-check",
+    "title": "Movable Typeに緊急の脆弱性、攻撃も確認：自社サイトが対象か発注先に聞く5つのこと",
+    "service": "quality",
+    "status": "failed",
+    "problems": [
+      "textlint (line 110): 文末が\"。\"で終わっていません。\n理由: 句点は文の境界を明確にし、読み手の理解を助けます\n修正: 適切な文末表現で文を完結させ、句点を追加してください\n例: 「〜です。」「〜ます。」「〜でした。」など"
+    ],
+    "file": "off-zenn/movable-type-wizard-vulnerability-check.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 74,
+      "output_tokens": 21186,
+      "cache_read_input_tokens": 373985,
+      "cache_creation_input_tokens": 136839,
+      "web_search_requests": 18
+    },
+    "cost_usd": 0.81
+  },
+  {
+    "date": "2026-12-05 09:00",
+    "pillar": "news",
+    "written_at": "2026-12-03T20:11:06.638Z",
+    "zenn": false,
+    "slug": "ipa-security-alert-vendor-questions",
+    "title": "IPAの新着セキュリティ情報を見たら、発注先に聞く3つのこと：非エンジニア向け確認手順",
+    "service": "quality",
+    "status": "failed",
+    "problems": [
+      "textlint (line 144): 文末が\"。\"で終わっていません。\n理由: 句点は文の境界を明確にし、読み手の理解を助けます\n修正: 適切な文末表現で文を完結させ、句点を追加してください\n例: 「〜です。」「〜ます。」「〜でした。」など",
+      "fact-check (self_claim, unsupported): 「私は「不具合調査・コードレビュー・セキュリティ診断」をお仕事としてお受けしています。」 — プロフィールにはこのサービス内容の記載がありません。セキュリティ関連の実績と資格はあります。 Fix: プロフィールに沿って、受けられる業務の範囲を確認のうえ記載してください。"
+    ],
+    "file": "off-zenn/ipa-security-alert-vendor-questions.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 52,
+      "output_tokens": 17555,
+      "cache_read_input_tokens": 188776,
+      "cache_creation_input_tokens": 103385,
+      "web_search_requests": 10
+    },
+    "cost_usd": 0.57
+  },
+  {
+    "date": "2026-12-05 09:00",
+    "pillar": "news",
+    "written_at": "2026-12-03T20:33:29.966Z",
+    "zenn": false,
+    "slug": "vmware-vcenter-ipa-alert-checklist",
+    "title": "VMware vCenterの認証回避の脆弱性、IPAが注意喚起：自社は対象か発注先に聞く4つのこと",
+    "service": "quality",
+    "status": "failed",
+    "problems": [
+      "textlint (line 121): 文末が\"。\"で終わっていません。\n理由: 句点は文の境界を明確にし、読み手の理解を助けます\n修正: 適切な文末表現で文を完結させ、句点を追加してください\n例: 「〜です。」「〜ます。」「〜でした。」など"
+    ],
+    "file": "off-zenn/vmware-vcenter-ipa-alert-checklist.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 76,
+      "output_tokens": 22981,
+      "cache_read_input_tokens": 421565,
+      "cache_creation_input_tokens": 129384,
+      "web_search_requests": 13
+    },
+    "cost_usd": 0.77
+  },
+  {
+    "date": "2026-12-05 09:00",
+    "pillar": "news",
+    "written_at": "2026-12-04T19:13:53.265Z",
+    "zenn": false,
+    "slug": "movable-type-os-command-injection-ipa",
+    "title": "Movable TypeのOSコマンドインジェクション注意喚起：「乗っ取り型」の意味と今週の動き方",
+    "service": "quality",
+    "status": "scheduled",
+    "fact_check_warnings": 5,
+    "file": "off-zenn/movable-type-os-command-injection-ipa.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 42,
+      "output_tokens": 8397,
+      "cache_read_input_tokens": 238516,
+      "cache_creation_input_tokens": 53657,
+      "web_search_requests": 9
+    },
+    "cost_usd": 0.36
+  },
+  {
+    "date": "2026-12-06 09:00",
+    "pillar": "sme",
+    "written_at": "2026-12-04T19:13:53.265Z",
+    "zenn": false,
+    "slug": "excel-aggregation-error-proof-process",
+    "title": "複数Excelの月次集計を約75%減らした案件から考える、入力ミスが起きない手順の作り方",
+    "service": "system",
+    "status": "scheduled",
+    "fact_check_warnings": 1,
+    "file": "off-zenn/excel-aggregation-error-proof-process.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 22,
+      "output_tokens": 10038,
+      "cache_read_input_tokens": 18076,
+      "cache_creation_input_tokens": 69667,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.28
+  },
+  {
+    "date": "2026-12-07 09:00",
+    "pillar": "ai-software",
+    "written_at": "2026-12-05T19:13:46.325Z",
+    "zenn": false,
+    "slug": "rag-tenant-test-checklist",
+    "title": "RAGの「検索→生成」を権限・参照元・拒否判定で検証する：マルチテナントSaaSで私が決めるテスト観点5つ",
+    "service": "ai-chatbot",
+    "status": "scheduled",
+    "fact_check_warnings": 1,
+    "file": "off-zenn/rag-tenant-test-checklist.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 30,
+      "output_tokens": 22027,
+      "cache_read_input_tokens": 9068,
+      "cache_creation_input_tokens": 105364,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.49
+  },
+  {
+    "date": "2026-12-08 09:00",
+    "pillar": "news",
+    "written_at": "2026-12-06T00:57:35.233Z",
+    "zenn": false,
+    "slug": "openai-anthropic-post-quantum-statement",
+    "title": "OpenAIとAnthropicが暗号移行を2027年前半へ前倒し：中小企業が今すぐ発注先に聞くこと",
+    "service": "ai-infra",
+    "status": "scheduled",
+    "fact_check_warnings": 1,
+    "file": "off-zenn/openai-anthropic-post-quantum-statement.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 42,
+      "output_tokens": 11967,
+      "cache_read_input_tokens": 177186,
+      "cache_creation_input_tokens": 77481,
+      "web_search_requests": 11
+    },
+    "cost_usd": 0.46
+  }
+]
