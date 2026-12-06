@@ -1,6 +1,6 @@
 # note header images (見出し画像, 1280×670) for note.com/rosy_condor7168: 70 warm, real-life
-# photos made with ChatGPT from the prompts in codemonkey0612.github.io/note-covers-rosy/prompts.md
-# (2026-12-06). The originals (1672×941 PNG) stay in that folder; these are center-cropped copies.
+# photos made with ChatGPT from the prompts in notes/covers/prompts.md
+# (2026-12-06). The originals (1672×941 PNG) are kept on your computer; these are center-cropped copies.
 #
 # scripts/crosspost.mjs gives each new note post an image: first the ones used least so far (so
 # all 70 are used before any repeats), and among those the one whose keywords best match the
