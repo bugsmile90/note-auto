@@ -16,5 +16,23 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.2
+  },
+  {
+    "date": "2026-12-08 09:00",
+    "zenn": "articles/rag-dedup-mmr-threshold-eval.md",
+    "written_at": "2026-12-06T15:56:11.328Z",
+    "title": "社内AIの回答が偏る原因は「同じ資料の古い版」だった？確認と直し方",
+    "file": "note-src/rag-dedup-mmr-threshold-eval.md",
+    "status": "scheduled",
+    "fact_check_warnings": 2,
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 8,
+      "output_tokens": 3611,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 32310,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.12
   }
 ]
