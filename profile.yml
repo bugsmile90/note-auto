@@ -356,6 +356,6 @@ services:
 platforms:
   zenn: takumiengineer   # https://zenn.dev/takumiengineer
   qiita: takumi_engineer # https://qiita.com/takumi_engineer
-  note: TODO           # your other note id: https://note.com/<this part>
+  note: rosy_condor7168  # https://note.com/rosy_condor7168
   bluesky: naviwork.bsky.social # your Bluesky handle, e.g. example.bsky.social (posts are made with an App Password, never your password)
   github: codemonkey0612
