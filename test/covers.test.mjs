@@ -11,12 +11,12 @@ import { coverFilter } from "../scripts/note-covers.mjs";
 const covers = loadCovers();
 const pick = (title, topics, used) => chooseCover(covers, { title, topics, used }).id;
 
-test("with nothing used yet, each article gets the mascot image that fits its topic", () => {
-  assert.equal(pick("Excelの転記・集計作業を約75%減らしたとき、最初にやったこと", ["excel", "python"]), "mascot-08");
-  assert.equal(pick("PHPの脆弱性：自社サイトで今確認すべきこと", ["php", "security"]), "mascot-06");
-  assert.equal(pick("社内問い合わせをAIチャットボットで減らす", ["chatbot"]), "mascot-02");
-  assert.equal(pick("配送状況の確認時間を約70%短縮した話", ["logistics"]), "mascot-10");
-  assert.equal(pick("今日の雑記", []), "mascot-01", "no match: the first in the list");
+test("with nothing used yet, each article gets the cover image that fits its topic", () => {
+  assert.equal(pick("Excelの転記・集計作業を約75%減らしたとき、最初にやったこと", ["excel", "python"]), "rosy-08");
+  assert.equal(pick("PHPの脆弱性：自社サイトで今確認すべきこと", ["php", "security"]), "rosy-06");
+  assert.equal(pick("社内問い合わせをAIチャットボットで減らす", ["chatbot"]), "rosy-02");
+  assert.equal(pick("配送状況の確認時間を約70%短縮した話", ["logistics"]), "rosy-10");
+  assert.equal(pick("今日の雑記", []), "rosy-01", "no match: the first in the list");
 });
 
 test("every image is used once before any is used twice; among the least used, the best fit wins", () => {
@@ -42,11 +42,11 @@ test("English keywords match whole words only", () => {
   assert.equal(chooseCover(T, { title: "CI/CDのpipelineを見直す", topics: ["test"] }).id, "t", "'pipeline' is not LINE");
 });
 
-test("all 85 mascot images are rendered at note's size, each with a theme and keywords", () => {
-  assert.equal(covers.length, 85);
+test("all 70 cover images are rendered at note's size, each with a theme and keywords", () => {
+  assert.equal(covers.length, 70);
   for (const c of covers) {
     const file = path.join(ROOT, "notes", coverPath(c));
-    assert.ok(fs.existsSync(file), `${coverPath(c)} is rendered (npm run note:covers -- --from ../note-covers)`);
+    assert.ok(fs.existsSync(file), `${coverPath(c)} is rendered (copied from note-covers-rosy)`);
     const { width, height } = imageSize(fs.readFileSync(file));
     assert.deepEqual([width, height], [1280, 670], coverPath(c));
     assert.ok(c.theme && c.keywords.length >= 3, c.id);
