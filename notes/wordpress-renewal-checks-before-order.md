@@ -7,8 +7,11 @@ hashtags:
   - WordPress
   - ホームページ
   - 業務効率化
-url: null
+url: https://note.com/rosy_condor7168/n/nedf97d7fbb35
 cover: covers/rosy-13.jpg
+note_id: "195700386"
+note_key: nedf97d7fbb35
+note_hash: a7251feaae98
 ---
 <!-- crossposted from off-zenn/wordpress-renewal-checks-before-order.md: edit that article, not this copy -->
 会社のホームページが、ずっと古いまま。そんな状態になっていませんか。
