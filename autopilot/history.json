@@ -1088,5 +1088,14 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.27
+  },
+  {
+    "date": "2026-12-09 09:00",
+    "slug": "small-start-system-scope-criteria",
+    "title": "配送状況の確認を約70%短縮した案件から考える、「システム化の範囲」を小さく切る4つの基準",
+    "file": "off-zenn/small-start-system-scope-criteria.md",
+    "written_at": "2026-12-07T02:29:54.414Z",
+    "status": "zenn refused",
+    "cost_usd": 0
   }
 ]
