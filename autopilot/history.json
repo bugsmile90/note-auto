@@ -1097,5 +1097,28 @@
     "written_at": "2026-12-07T02:29:54.414Z",
     "status": "zenn refused",
     "cost_usd": 0
+  },
+  {
+    "date": "2026-12-10 09:00",
+    "pillar": "case-story",
+    "written_at": "2026-12-08T06:27:35.510Z",
+    "zenn": false,
+    "slug": "multitenant-ai-saas-tenant-differences",
+    "title": "複数企業のAI基盤で「企業ごとの違い」を設定に逃がした話：マルチテナントSaaS開発で私が決めたこと",
+    "service": "ai-chatbot",
+    "status": "failed",
+    "problems": [
+      "textlint (line 303): 文末が\"。\"で終わっていません。\n理由: 句点は文の境界を明確にし、読み手の理解を助けます\n修正: 適切な文末表現で文を完結させ、句点を追加してください\n例: 「〜です。」「〜ます。」「〜でした。」など"
+    ],
+    "file": "off-zenn/multitenant-ai-saas-tenant-differences.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 30,
+      "output_tokens": 32605,
+      "cache_read_input_tokens": 8628,
+      "cache_creation_input_tokens": 116573,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.62
   }
 ]
