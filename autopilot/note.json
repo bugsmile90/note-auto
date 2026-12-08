@@ -52,5 +52,23 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.1
+  },
+  {
+    "date": "2026-12-10 09:00",
+    "zenn": "articles/knowledge-search-permission-design.md",
+    "written_at": "2026-12-08T06:44:57.761Z",
+    "title": "社内の資料検索で「見せてはいけない文書」を守る考え方と、探す時間を約60%減らした案件の話",
+    "file": "note-src/knowledge-search-permission-design.md",
+    "status": "scheduled",
+    "fact_check_warnings": 1,
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 16,
+      "output_tokens": 6248,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 53458,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.2
   }
 ]

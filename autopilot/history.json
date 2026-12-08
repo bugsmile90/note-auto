@@ -1120,5 +1120,26 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.62
+  },
+  {
+    "date": "2026-12-10 09:00",
+    "pillar": "case-story",
+    "written_at": "2026-12-08T06:44:57.761Z",
+    "zenn": true,
+    "slug": "knowledge-search-permission-design",
+    "title": "社内情報の検索時間を約60%短縮した案件で、検索の「閲覧権限」をDB側かインデックス側か迷った話",
+    "service": "system",
+    "status": "scheduled",
+    "fact_check_warnings": 0,
+    "file": "articles/knowledge-search-permission-design.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 26,
+      "output_tokens": 11808,
+      "cache_read_input_tokens": 27392,
+      "cache_creation_input_tokens": 72792,
+      "web_search_requests": 4
+    },
+    "cost_usd": 0.35
   }
 ]
