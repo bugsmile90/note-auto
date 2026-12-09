@@ -8,15 +8,14 @@ name: Publish articles
 on:
   push:
     branches: [main]
-  # GitHub starts scheduled runs late or drops some, so there are several tries. The first one
-  # to start before 09:00 waits until 09:00 and posts; the others find nothing left to do.
+  # The on-time start is cron on the assasin-note server (rosy-clock/rosy-clock.sh): 08:50 JST
+  # with at: 09:00, then 09:20 JST. GitHub's own schedule below is only a backup, after 09:00 so it
+  # never sits waiting (private repos have 2,000 free Actions minutes a month); it starts runs
+  # hours late or drops them, and a run with nothing left to post ends in seconds.
   schedule:
-    - cron: "47 19 * * *" # 04:47 JST
-    - cron: "47 20 * * *" # 05:47 JST
-    - cron: "47 21 * * *" # 06:47 JST
-    - cron: "47 22 * * *" # 07:47 JST
-    - cron: "37 23 * * *" # 08:37 JST
-    - cron: "7 1 * * *"   # 10:07 JST: fallback if the morning runs were dropped
+    - cron: "7 1 * * *"   # 10:07 JST
+    - cron: "7 4 * * *"   # 13:07 JST
+    - cron: "7 9 * * *"   # 18:07 JST
   workflow_dispatch:
     inputs:
       at:
