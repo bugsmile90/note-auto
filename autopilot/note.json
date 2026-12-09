@@ -90,5 +90,23 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.29
+  },
+  {
+    "date": "2026-12-11 09:00",
+    "zenn": "articles/delivery-status-update-design.md",
+    "written_at": "2026-12-09T04:07:25.835Z",
+    "title": "電話と管理表に散らばった配送状況を一本化して、確認時間が約70%減った話",
+    "file": "note-src/delivery-status-update-design.md",
+    "status": "scheduled",
+    "fact_check_warnings": 1,
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 24,
+      "output_tokens": 10338,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 77728,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.3
   }
 ]
