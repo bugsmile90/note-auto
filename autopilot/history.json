@@ -1171,5 +1171,14 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.44
+  },
+  {
+    "date": "2026-12-11 09:00",
+    "slug": "delivery-status-update-design",
+    "title": "配送状況の確認を約70%短縮した案件と、ステータス更新口を一本化する設計の考え方",
+    "file": "off-zenn/delivery-status-update-design.md",
+    "written_at": "2026-12-09T04:45:49.191Z",
+    "status": "zenn refused",
+    "cost_usd": 0
   }
 ]
