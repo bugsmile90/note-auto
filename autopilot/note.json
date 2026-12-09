@@ -70,5 +70,25 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.2
+  },
+  {
+    "date": "2026-12-11 09:00",
+    "zenn": "articles/delivery-status-update-design.md",
+    "written_at": "2026-12-09T03:42:58.205Z",
+    "title": "電話と管理表をやめて、配送状況の確認が約70%短縮した話",
+    "file": "note-src/delivery-status-update-design.md",
+    "status": "failed",
+    "problems": [
+      "fact-check (self_claim, unsupported): 「電話や表の見比べが、一覧と地図を見る作業に変わったことが大きいと考えていますが、断定はしません。」 — 要因分析は推測と明記されており、記録にも内訳はない。誤りではないが裏付けはない。 Fix: 現状の「断定しない」表現のままで問題ない。"
+    ],
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 24,
+      "output_tokens": 9654,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 77388,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.29
   }
 ]
