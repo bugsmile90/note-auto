@@ -108,5 +108,23 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.3
+  },
+  {
+    "date": "2026-12-12 09:00",
+    "zenn": "articles/knowledge-search-ingestion-first.md",
+    "written_at": "2026-12-10T08:18:15.652Z",
+    "title": "社内検索で探す時間を減らすなら、私が先に固めるのは検索ではなく取り込みです",
+    "file": "note-src/knowledge-search-ingestion-first.md",
+    "status": "scheduled",
+    "fact_check_warnings": 0,
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 24,
+      "output_tokens": 8733,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 76119,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.28
   }
 ]
