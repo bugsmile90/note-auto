@@ -1210,5 +1210,28 @@
     "written_at": "2026-12-10T09:31:30.673Z",
     "status": "zenn refused",
     "cost_usd": 0
+  },
+  {
+    "date": "2026-12-13 09:00",
+    "pillar": "case-story",
+    "written_at": "2026-12-11T09:45:00.905Z",
+    "zenn": false,
+    "slug": "pyside-excel-tool-for-non-engineers",
+    "title": "複数Excelの手作業集計を約75%削減した話：PySideで「ITに詳しくない担当者」が使える画面にした判断",
+    "service": "system",
+    "status": "failed",
+    "problems": [
+      "fact-check (self_claim, unsupported): 「ITに詳しくない担当者向けに、私が優先した考え方は2つです。画面上で判断を求めないこと、そして結果を数字で見せることです。」 — プロフィールには「ITに詳しくない担当者でも使える画面にした」とだけあります。優先した考え方が2つあったという経緯は書かれていません。 Fix: ITに詳しくない担当者向けなら、私なら「画面上で判断を求めない」「結果を数字で見せる」の2点を優先します。"
+    ],
+    "file": "off-zenn/pyside-excel-tool-for-non-engineers.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 28,
+      "output_tokens": 20120,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 101152,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.45
   }
 ]
