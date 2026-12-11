@@ -1254,5 +1254,14 @@
       "web_search_requests": 3
     },
     "cost_usd": 0.38
+  },
+  {
+    "date": "2026-12-13 09:00",
+    "slug": "auth-inventory-owasp-retest",
+    "title": "認証・認可がバラバラな既存アプリで、まず「どこに穴があるか」を棚卸しした話：OWASP観点の調査と再テスト",
+    "file": "off-zenn/auth-inventory-owasp-retest.md",
+    "written_at": "2026-12-11T19:13:28.034Z",
+    "status": "zenn refused",
+    "cost_usd": 0
   }
 ]
