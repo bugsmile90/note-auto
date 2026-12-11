@@ -126,5 +126,23 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.28
+  },
+  {
+    "date": "2026-12-13 09:00",
+    "zenn": "articles/auth-inventory-owasp-retest.md",
+    "written_at": "2026-12-11T10:11:03.202Z",
+    "title": "【保存版】前任者が作ったアプリの「鍵のかけ方」がバラバラだったとき、最初にやること",
+    "file": "note-src/auth-inventory-owasp-retest.md",
+    "status": "scheduled",
+    "fact_check_warnings": 0,
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 24,
+      "output_tokens": 9108,
+      "cache_read_input_tokens": 60695,
+      "cache_creation_input_tokens": 60920,
+      "web_search_requests": 2
+    },
+    "cost_usd": 0.28
   }
 ]

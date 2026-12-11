@@ -1233,5 +1233,26 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.45
+  },
+  {
+    "date": "2026-12-13 09:00",
+    "pillar": "case-story",
+    "written_at": "2026-12-11T10:11:03.202Z",
+    "zenn": true,
+    "slug": "auth-inventory-owasp-retest",
+    "title": "認証・認可がバラバラな既存アプリで、まず「どこに穴があるか」を棚卸しした話：OWASP観点の調査と再テスト",
+    "service": "quality",
+    "status": "scheduled",
+    "fact_check_warnings": 0,
+    "file": "articles/auth-inventory-owasp-retest.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 32,
+      "output_tokens": 13799,
+      "cache_read_input_tokens": 87199,
+      "cache_creation_input_tokens": 78968,
+      "web_search_requests": 3
+    },
+    "cost_usd": 0.38
   }
 ]
