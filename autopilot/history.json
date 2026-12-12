@@ -1284,5 +1284,14 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.32
+  },
+  {
+    "date": "2026-12-14 09:00",
+    "slug": "rag-eval-set-maintenance-rules",
+    "title": "RAGの評価用質問セットを「壊れにくく」育てる：社内文書RAG案件で私が採る運用ルール4つ",
+    "file": "off-zenn/rag-eval-set-maintenance-rules.md",
+    "written_at": "2026-12-12T19:13:22.651Z",
+    "status": "zenn refused",
+    "cost_usd": 0
   }
 ]
