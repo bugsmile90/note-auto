@@ -144,5 +144,23 @@
       "web_search_requests": 2
     },
     "cost_usd": 0.28
+  },
+  {
+    "date": "2026-12-14 09:00",
+    "zenn": "articles/rag-eval-set-maintenance-rules.md",
+    "written_at": "2026-12-12T10:08:41.947Z",
+    "title": "社内AIの「点数は良いのに使えない」を減らす、質問リストの育て方",
+    "file": "note-src/rag-eval-set-maintenance-rules.md",
+    "status": "scheduled",
+    "fact_check_warnings": 0,
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 16,
+      "output_tokens": 5598,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 54494,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.19
   }
 ]
