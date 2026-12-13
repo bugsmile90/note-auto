@@ -1293,5 +1293,26 @@
     "written_at": "2026-12-12T19:13:22.651Z",
     "status": "zenn refused",
     "cost_usd": 0
+  },
+  {
+    "date": "2026-12-15 09:00",
+    "pillar": "news",
+    "written_at": "2026-12-13T07:59:18.880Z",
+    "zenn": true,
+    "slug": "dotnet-framework-cve-2026-142748-check",
+    "title": ".NET Frameworkの重大な脆弱性で悪用確認：古い社内システムを持つ会社が今週発注先に聞くこと",
+    "service": "quality",
+    "status": "scheduled",
+    "fact_check_warnings": 1,
+    "file": "articles/dotnet-framework-cve-2026-142748-check.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 58,
+      "output_tokens": 14596,
+      "cache_read_input_tokens": 309923,
+      "cache_creation_input_tokens": 96030,
+      "web_search_requests": 12
+    },
+    "cost_usd": 0.57
   }
 ]

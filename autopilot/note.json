@@ -162,5 +162,23 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.19
+  },
+  {
+    "date": "2026-12-15 09:00",
+    "zenn": "articles/dotnet-framework-cve-2026-142748-check.md",
+    "written_at": "2026-12-13T07:59:18.880Z",
+    "title": "古い社内システムがある会社へ。今週、発注先に聞いてほしい5つのこと",
+    "file": "note-src/dotnet-framework-cve-2026-142748-check.md",
+    "status": "scheduled",
+    "fact_check_warnings": 2,
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 28,
+      "output_tokens": 8675,
+      "cache_read_input_tokens": 90753,
+      "cache_creation_input_tokens": 59494,
+      "web_search_requests": 5
+    },
+    "cost_usd": 0.3
   }
 ]
