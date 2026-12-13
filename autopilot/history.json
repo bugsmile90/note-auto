@@ -1314,5 +1314,14 @@
       "web_search_requests": 12
     },
     "cost_usd": 0.57
+  },
+  {
+    "date": "2026-12-15 09:00",
+    "slug": "dotnet-framework-cve-2026-142748-check",
+    "title": ".NET Frameworkの重大な脆弱性で悪用確認：古い社内システムを持つ会社が今週発注先に聞くこと",
+    "file": "off-zenn/dotnet-framework-cve-2026-142748-check.md",
+    "written_at": "2026-12-13T09:06:28.714Z",
+    "status": "zenn refused",
+    "cost_usd": 0
   }
 ]
