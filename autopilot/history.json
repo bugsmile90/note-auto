@@ -1365,5 +1365,14 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.15
+  },
+  {
+    "date": "2026-12-25 09:00",
+    "slug": "ec-inventory-product-master-first",
+    "title": "在庫更新の約80%を自動化した案件から考える、販売サイトごとの商品コードのズレを先に潰す理由",
+    "file": "off-zenn/ec-inventory-product-master-first.md",
+    "written_at": "2026-12-24T19:13:30.989Z",
+    "status": "zenn refused",
+    "cost_usd": 0
   }
 ]
