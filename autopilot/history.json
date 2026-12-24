@@ -1323,5 +1323,47 @@
     "written_at": "2026-12-13T09:06:28.714Z",
     "status": "zenn refused",
     "cost_usd": 0
+  },
+  {
+    "date": "2026-12-25 09:00",
+    "pillar": "case-story",
+    "written_at": "2026-12-24T03:13:19.211Z",
+    "zenn": true,
+    "slug": "ec-inventory-product-master-first",
+    "title": "在庫更新の約80%を自動化した案件から考える、販売サイトごとの商品コードのズレを先に潰す理由",
+    "service": "system",
+    "status": "scheduled",
+    "fact_check_warnings": 0,
+    "file": "articles/ec-inventory-product-master-first.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 20,
+      "output_tokens": 9734,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 68741,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.27
+  },
+  {
+    "date": "2026-12-26 09:00",
+    "pillar": "sme",
+    "written_at": "2026-12-24T03:13:19.211Z",
+    "zenn": false,
+    "slug": "year-end-manual-work-checklist",
+    "title": "年末年始に止まって困る業務を洗い出す：Excel集計を約75%減らした案件から考える、休み前の4つの確認",
+    "service": "system",
+    "status": "scheduled",
+    "fact_check_warnings": 2,
+    "file": "off-zenn/year-end-manual-work-checklist.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 12,
+      "output_tokens": 4621,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 42457,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.15
   }
 ]

@@ -180,5 +180,41 @@
       "web_search_requests": 5
     },
     "cost_usd": 0.3
+  },
+  {
+    "date": "2026-12-25 09:00",
+    "zenn": "articles/ec-inventory-product-master-first.md",
+    "written_at": "2026-12-24T03:13:19.211Z",
+    "title": "複数の販売サイトの在庫がズレる原因は「商品コード」だった話",
+    "file": "note-src/ec-inventory-product-master-first.md",
+    "status": "scheduled",
+    "fact_check_warnings": 0,
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 24,
+      "output_tokens": 7787,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 74282,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.26
+  },
+  {
+    "date": "2026-12-26 09:00",
+    "zenn": "off-zenn/year-end-manual-work-checklist.md",
+    "written_at": "2026-12-24T03:13:19.211Z",
+    "title": "年末のうちに「Excel作業の棚卸し」をしておくと役立つ理由と、書き出す3行メモ",
+    "file": "note-src/year-end-manual-work-checklist.md",
+    "status": "scheduled",
+    "fact_check_warnings": 1,
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 24,
+      "output_tokens": 10307,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 77765,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.3
   }
 ]
