@@ -234,5 +234,23 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.2
+  },
+  {
+    "date": "2026-12-28 09:00",
+    "zenn": "articles/ipa-year-end-security-2026-contact.md",
+    "written_at": "2026-12-25T23:26:50.225Z",
+    "title": "【保存版】年末年始にサイトの脆弱性が見つかったら、誰が止めるか決めていますか",
+    "file": "note-src/ipa-year-end-security-2026-contact.md",
+    "status": "scheduled",
+    "fact_check_warnings": 2,
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 36,
+      "output_tokens": 12455,
+      "cache_read_input_tokens": 90578,
+      "cache_creation_input_tokens": 90178,
+      "web_search_requests": 6
+    },
+    "cost_usd": 0.43
   }
 ]
