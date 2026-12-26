@@ -1425,5 +1425,14 @@
       "web_search_requests": 16
     },
     "cost_usd": 0.73
+  },
+  {
+    "date": "2026-12-28 09:00",
+    "slug": "ipa-year-end-security-2026-contact",
+    "title": "IPAの年末年始セキュリティ注意喚起(12/17)：休暇中に脆弱性が出たら誰が決めるか",
+    "file": "off-zenn/ipa-year-end-security-2026-contact.md",
+    "written_at": "2026-12-26T01:06:43.749Z",
+    "status": "zenn refused",
+    "cost_usd": 0
   }
 ]
