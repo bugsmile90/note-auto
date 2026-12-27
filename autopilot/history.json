@@ -1455,5 +1455,14 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.28
+  },
+  {
+    "date": "2026-12-29 09:00",
+    "slug": "webrtc-recording-conversion-design",
+    "title": "ライブ配信の運営作業を約50%削減した案件から考える、WebRTCの録画と動画変換を先に設計する理由",
+    "file": "off-zenn/webrtc-recording-conversion-design.md",
+    "written_at": "2026-12-27T00:40:34.537Z",
+    "status": "zenn refused",
+    "cost_usd": 0
   }
 ]
