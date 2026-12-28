@@ -1485,5 +1485,14 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.37
+  },
+  {
+    "date": "2026-12-30 09:00",
+    "slug": "excel-handover-manual-before-automation",
+    "title": "定型処理を約75%減らした自動化案件から考える、依頼前に作る資料の3つの書き出し方",
+    "file": "off-zenn/excel-handover-manual-before-automation.md",
+    "written_at": "2026-12-28T00:59:44.514Z",
+    "status": "zenn refused",
+    "cost_usd": 0
   }
 ]
