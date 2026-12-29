@@ -288,5 +288,23 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.2
+  },
+  {
+    "date": "2026-12-31 09:00",
+    "zenn": "articles/multitenant-rag-eval-dataset-design.md",
+    "written_at": "2026-12-29T02:24:54.951Z",
+    "title": "社内AIが「他の会社の情報」を答えたら？品質を守るための\"テスト問題\"の作り方",
+    "file": "note-src/multitenant-rag-eval-dataset-design.md",
+    "status": "scheduled",
+    "fact_check_warnings": 0,
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 16,
+      "output_tokens": 6880,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 56806,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.21
   }
 ]
