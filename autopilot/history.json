@@ -1554,5 +1554,26 @@
     "written_at": "2026-12-30T01:51:56.144Z",
     "status": "zenn refused",
     "cost_usd": 0
+  },
+  {
+    "date": "2027-01-02 09:00",
+    "pillar": "sme",
+    "written_at": "2026-12-31T00:28:27.287Z",
+    "zenn": true,
+    "slug": "excel-automation-first-month-plan",
+    "title": "新年に「業務を楽にしたい」と思ったら：Excel作業を約75%減らした案件から考える、最初の1か月の進め方",
+    "service": "system",
+    "status": "scheduled",
+    "fact_check_warnings": 2,
+    "file": "articles/excel-automation-first-month-plan.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 22,
+      "output_tokens": 9285,
+      "cache_read_input_tokens": 18891,
+      "cache_creation_input_tokens": 69063,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.27
   }
 ]

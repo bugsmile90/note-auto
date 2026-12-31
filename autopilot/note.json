@@ -324,5 +324,23 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.2
+  },
+  {
+    "date": "2027-01-02 09:00",
+    "zenn": "articles/excel-automation-first-month-plan.md",
+    "written_at": "2026-12-31T00:28:27.287Z",
+    "title": "Excelの転記作業を約75%減らした話と、新年に最初の一歩を小さく踏み出す方法",
+    "file": "note-src/excel-automation-first-month-plan.md",
+    "status": "scheduled",
+    "fact_check_warnings": 0,
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 16,
+      "output_tokens": 6747,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 53939,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.2
   }
 ]
