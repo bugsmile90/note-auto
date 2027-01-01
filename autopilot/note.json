@@ -342,5 +342,23 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.2
+  },
+  {
+    "date": "2027-01-03 09:00",
+    "zenn": "articles/ai-code-review-rag-checklist.md",
+    "written_at": "2027-01-01T00:36:10.557Z",
+    "title": "AIが作った社内チャットボットを安心して使うために、発注前に確認したい5つのこと",
+    "file": "note-src/ai-code-review-rag-checklist.md",
+    "status": "scheduled",
+    "fact_check_warnings": 1,
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 16,
+      "output_tokens": 7286,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 56480,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.21
   }
 ]
