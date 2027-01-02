@@ -1635,5 +1635,14 @@
       "web_search_requests": 16
     },
     "cost_usd": 0.6
+  },
+  {
+    "date": "2027-01-04 09:00",
+    "slug": "ipa-december-microsoft-acrobat-check",
+    "title": "IPAが12月に出したMicrosoftとAcrobatの脆弱性対策、年明け初日に社内で確認したい4つのこと",
+    "file": "off-zenn/ipa-december-microsoft-acrobat-check.md",
+    "written_at": "2027-01-02T01:57:38.685Z",
+    "status": "zenn refused",
+    "cost_usd": 0
   }
 ]
