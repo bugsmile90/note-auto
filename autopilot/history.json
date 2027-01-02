@@ -1614,5 +1614,26 @@
     "written_at": "2027-01-01T01:53:31.239Z",
     "status": "zenn refused",
     "cost_usd": 0
+  },
+  {
+    "date": "2027-01-04 09:00",
+    "pillar": "news",
+    "written_at": "2027-01-02T00:43:50.249Z",
+    "zenn": true,
+    "slug": "ipa-december-microsoft-acrobat-check",
+    "title": "IPAが12月に出したMicrosoftとAcrobatの脆弱性対策、年明け初日に社内で確認したい4つのこと",
+    "service": "quality",
+    "status": "scheduled",
+    "fact_check_warnings": 0,
+    "file": "articles/ipa-december-microsoft-acrobat-check.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 54,
+      "output_tokens": 15493,
+      "cache_read_input_tokens": 274048,
+      "cache_creation_input_tokens": 90487,
+      "web_search_requests": 16
+    },
+    "cost_usd": 0.6
   }
 ]
